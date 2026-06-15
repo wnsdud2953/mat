@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>맛집 소개 페이지</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        .container { width: 900px; margin: 20px auto; border: 2px solid #000; padding: 10px; }
+        header { padding: 20px; border: 2px solid #000; margin-bottom: 10px; text-align: center; background: #f4f4f4; }
+        
+        main { display: flex; gap: 10px; }
+        
+        .left { width: 65%; border: 2px solid #000; padding: 20px; }
+        .right { width: 35%; border: 2px solid #000; padding: 20px; }
+        
+        .restaurant { margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px dashed #ccc; }
+        .link-a { display: block; margin: 10px 0; padding: 10px; background: #ff6347; color: white; text-align: center; text-decoration: none; border-radius: 5px; }
+        .link-a:hover { background: #e5533d; }
+        
+        footer { padding: 20px; border: 2px solid #000; margin-top: 10px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>오늘의 맛집 추천 리스트</h1>
+        </header>
+
+        <main>
+            <section class="left">
+                <article class="restaurant">
+                    <h2>숲길 holzwege</h2><br>
+                    <img src='link1/숲길.jpg' width='300'>
+                    <p>가게 주소: 서울 마포구 동교로13길 14 1층<p>
+                    <p>중세풍 판타지스러우면서도 이세계가 생각나는 감성넘치는 맛집! </p> <br>
+                    <a href="https://www.instagram.com/soopgil.holzwege/" class="link-a">🌳숲길 holzwege 인스타그램🌳</a>
+
+                </article>
+                <article class="restaurant">
+                    <h2>슬로우어스</h2>
+                    <img src='https://search.pstatic.net/common/?src=https%3A%2F%2Fpup-review-phinf.pstatic.net%2FMjAyNjA2MTJfOTEg%2FMDAxNzgxMjM2NTk0MzIx.dg_zgEfI8mb5Q0wgcUPBtNppa2PTQYSriZ-0a6H0NMgg.gAqv1l6dbWYFaZimzXkaHlT4T1RmV9Xj-APt693A3IIg.JPEG%2FCF5A37B3-53CA-42D6-9EF4-1B05A3ECC540.jpeg%3Ftype%3Dw1500_60_sharpen' width='300'>
+                    <p>가게 주소: 서울 송파구 석촌호수로 230 1층 104~107호</p>
+                    <p>석촌 호수에서 열대지방에 온 듯한 분위기의 브런치 카페!</p><br>
+                    <a href="https://www.instagram.com/slowus_seoul/reels/" class="link-a">🦎슬로우어스🦎</a>
+                </article>
+                <article class="restaurant">
+                    <h2>청춘식당미래소년</h2><br>
+                    <img src="https://search.pstatic.net/common/?src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20260401_185%2F17750416159051UvYa_JPEG%2F1000010595.jpg" width="300">
+                    <p>가게 주소: 서울 서초구 나루터로12길 30 청춘식당미래소년</p>
+                    <p>귀여운 양과 함께 브런치를 즐길 수 있다!</p>
+                    <a href="https://www.instagram.com/future_boy_master/"class="link-a">🐑청춘식당미래소년🐑</a>
+                </article>
+            </section>
+
+            <aside class="right">
+                <h3>가게 위치</h3>
+                <a href="https://map.naver.com/p/search/%EC%88%B2%EA%B8%B8/place/1413125855?c=12.43,0,0,0,dh&placePath=/home?from=map&fromPanelNum=2&timestamp=202606151324&locale=ko&svcName=map_pcv5&searchText=%EC%88%B2%EA%B8%B8" class="link-a">숲길 holzwege</a>
+                <a href="https://map.naver.com/p/search/%EC%8A%AC%EB%A1%9C%EC%9A%B0%EC%96%B4%EC%8A%A4/place/1151172532?c=15.00,0,0,0,dh&placePath=/home?bk_query=%EC%8A%AC%EB%A1%9C%EC%9A%B0%EC%96%B4%EC%8A%A4&entry=bmp&fromPanelNum=2&timestamp=202606151325&locale=ko&svcName=map_pcv5&searchText=%EC%8A%AC%EB%A1%9C%EC%9A%B0%EC%96%B4%EC%8A%A4&entry=bmp&fromPanelNum=2&timestamp=202606151325&locale=ko&svcName=map_pcv5&searchText=%EC%8A%AC%EB%A1%9C%EC%9A%B0%EC%96%B4%EC%8A%A4&from=map" class="link-a">슬로우어스</a>
+                <a href="https://map.naver.com/p/search/%EC%B2%AD%EC%B6%98%EC%8B%9D%EB%8B%B9%EB%AF%B8%EB%9E%98%EC%86%8C%EB%85%84/place/36651713?c=15.00,0,0,0,dh&isCorrectAnswer=true&placePath=/menu?fromPanelNum=1&additionalHeight=76&timestamp=202606151327&locale=ko&svcName=map_pcv5&searchText=%EC%B2%AD%EC%B6%98%EC%8B%9D%EB%8B%B9%EB%AF%B8%EB%9E%98%EC%86%8C%EB%85%84&fromPanelNum=1&additionalHeight=76&timestamp=202606151327&locale=ko&svcName=map_pcv5&searchText=%EC%B2%AD%EC%B6%98%EC%8B%9D%EB%8B%B9%EB%AF%B8%EB%9E%98%EC%86%8C%EB%85%84" class="link-a">청춘식당미래소년
+</a>
+                <hr style="margin: 20px 0;">
+            </aside>
+        </main>
+
+        
+    </div>
+
+</body>
+</html>
